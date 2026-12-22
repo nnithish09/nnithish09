@@ -2,7 +2,7 @@
 
 **FULL STACK DEVELOPER  •  AI/ML ENGINEER**
 
-Building intelligent software through full-stack development and applied AI.
+Building EquiSkill — an AI-powered e-learning platform
 
 \<br/>
 
@@ -20,44 +20,37 @@ Full stack developer from India, building software where clean engineering meets
 \<br/>\<br/>
 \<img src="[https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind](https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind)" />
 
-\</td>
-\<td align="center" valign="top" width="25%">
+\</td> \<td align="center" valign="top" width="25%">
 
 **Backend**
 \<br/>\<br/>
 \<img src="[https://skillicons.dev/icons?i=nodejs,express,prisma](https://skillicons.dev/icons?i=nodejs,express,prisma)" />
 
-\</td>
-\<td align="center" valign="top" width="25%">
+\</td> \<td align="center" valign="top" width="25%">
 
 **Data & Cloud**
 \<br/>\<br/>
 \<img src="[https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,gcp](https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,gcp)" />
 
-\</td>
-\<td align="center" valign="top" width="25%">
+\</td> \<td align="center" valign="top" width="25%">
 
 **Tools**
 \<br/>\<br/>
 \<img src="[https://skillicons.dev/icons?i=git,docker,figma,postman](https://skillicons.dev/icons?i=git,docker,figma,postman)" />
 
-\</td>
-\</tr>
-\</table>
+\</td> \</tr> \</table>
 
 \<br/>
 
 ## `03`  CONTRIBUTION GRAPH
 
-\<div align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/nnithish09/nnithish09/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nnithish09/nnithish09/output/github-contribution-grid-snake-dark.svg)" alt="Snake Animation" width="100%" />
-\</div>
+\<div align="center">   \<img src="[https://raw.githubusercontent.com/nnithish09/nnithish09/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/nnithish09/nnithish09/output/github-contribution-grid-snake-dark.svg)" alt="Snake Animation" width="100%" /> \</div>
 
 \<br/>
 
 ## `04`  TIMELINE
 
-\<pre> 2026   →   Exploring RAG pipelines & scalable AI-integrated systems 2026   →   Developing Margarakshak, an AI-powered tourist safety companion 2025   →   Studying Advanced C++, DSA & System Design Now    →   Contributing to open-source full stack & AI/ML projects \</pre>
+\<pre> 2026   →   Exploring RAG pipelines & scalable AI-integrated systems 2026   →   Building Margarakshak, an AI-powered tourist safety companion 2025   →   Studying Advanced C++, DSA & System Design Now    →   Contributing to open-source full stack & AI/ML projects \</pre>
 
 \<br/>
 
