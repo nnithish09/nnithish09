@@ -41,7 +41,7 @@ const nithish = {
 
 <img src="https://streak-stats.demolab.com?user=nnithish09&hide_border=true&background=090B1F&ring=A78BFA&fire=F472B6&currStreakLabel=22D3EE&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nnithish09&bg_color=090B1F&color=E2E8F0&line=A78BFA&point=22D3EE&area=true&hide_border=true" width="100%" alt="Activity graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nnithish09&theme=react-dark&hide_border=true&area=true" width="100%" alt="Activity graph"/>
 
 </div>
 
